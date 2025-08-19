@@ -1,0 +1,1 @@
+This project was presented as part of my final exam for QA Front End Testing Regular Exam. It involves Front End automatic testing of the Foody Application.
